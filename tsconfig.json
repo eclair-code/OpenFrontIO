@@ -28,6 +28,7 @@
     "proprietary/**/*",
     "generated/**/*",
     "tests/**/*",
+    "tools/**/*",
     "src/scripts",
     "vite.config.ts"
   ],

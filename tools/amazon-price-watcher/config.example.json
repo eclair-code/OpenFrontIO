@@ -1,0 +1,24 @@
+{
+  "marketplace": "amazon.fr",
+  "currency": "EUR",
+  "acceptLanguage": "fr-FR,fr;q=0.9",
+  "checkIntervalMinutes": 30,
+  "delayBetweenProductsSeconds": 10,
+  "dealThresholdPct": 40,
+  "errorThresholdPct": 70,
+  "minHistoryPoints": 5,
+  "alertCooldownHours": 6,
+  "discordWebhookUrl": "https://discord.com/api/webhooks/XXXX/YYYY",
+  "ntfyTopic": "mon-topic-prive-amazon",
+  "products": [
+    {
+      "asin": "B0CHX1W1XY",
+      "label": "PS5 Slim",
+      "targetPrice": 350
+    },
+    {
+      "asin": "B09B8V1LZ3",
+      "label": "Echo Dot 5"
+    }
+  ]
+}

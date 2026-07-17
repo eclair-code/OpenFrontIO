@@ -20,6 +20,7 @@
     "lint:fix": "eslint --fix",
     "prepare": "husky",
     "gen-maps": "cd map-generator && go run . && npm run format",
+    "price-watcher": "tsx tools/amazon-price-watcher/watcher.ts",
     "inst": "npm ci --ignore-scripts"
   },
   "lint-staged": {
